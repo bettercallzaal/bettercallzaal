@@ -51,7 +51,7 @@ Everything below is folded. Open what you need.
 | **ZAOstock** | A free, one-day music festival in Ellsworth, Maine. Seven acts played on 3 October 2026, livestreamed on Twitch. | Organizer, MC and stage manager | [zaostock.com](https://zaostock.com) / [Replays](https://www.twitch.tv/zaofestivals/videos) |
 | **ZAO Festivals** | The events arm of The ZAO: ZAO-PALOOZA at NFT NYC, ZAO-CHELLA at Miami Art Basel in December 2024 with a live WaveWarZ battle, and ZAOstock. | Organizer | [X](https://x.com/ZAOFestivals) / [YouTube](https://www.youtube.com/@zaofestivals) |
 | **WaveWarZ** | Onchain music battles on Solana where the losing artist is still paid. Founded and built by Hurric4n3ike. | Co-founder on the ZAO side: ecosystem strategy and partnerships. I own the public analytics. | [wavewarz.com](https://wavewarz.com) / [Analytics](https://wwtracker.vercel.app) |
-| **ZAO Fractal** | The weekly Respect Game: members rank each other's contributions and the results settle onchain. Mondays at 6pm Eastern, weekly since 2024. | I started it in 2024 and run it | [zaofractal.vercel.app](https://zaofractal.vercel.app) |
+| **ZAO Fractal** | The weekly Respect Game: members rank each other's contributions and the results settle onchain. Mondays at 6pm Eastern, weekly since 2024. | I started it in 2024 and run it | [fractal.thezao.com](https://fractal.thezao.com) |
 | **ZABAL Gamez** | A free, three-month build event for Farcaster creators. Season 1 ran June to August 2026. | I set the goals and made the calls | [zabalgamez.com](https://zabalgamez.com) / [Results](https://zabalgamez.com/results) |
 | **ZAO OS** | The lab and open monorepo where new ZAO things are prototyped before they graduate: app, agent tooling and a public research library of more than 2,200 numbered docs as of 11 October 2026. | Direction and review | [zaoos.com](https://zaoos.com) / [GitHub](https://github.com/bettercallzaal/ZAOOS) / [Research](https://github.com/bettercallzaal/ZAOOS/tree/main/research) |
 | **The ZAO bounty board** | Paid bounties on POIDH, judged in public. | I run the rounds | [poidhz.com](https://poidhz.com) |
@@ -133,7 +133,7 @@ ZAO DEVZ builds the websites and tools used by The ZAO's events and community pr
 |---|---|---|
 | [ZAOstock](https://github.com/ZAODEVZ/ZAOstock) | The festival site and its tooling | [zaostock.com](https://zaostock.com) |
 | [zabalgames](https://github.com/ZAODEVZ/zabalgames) | The ZABAL Gamez site | [zabalgamez.com](https://zabalgamez.com) |
-| [ZAOfractal](https://github.com/ZAODEVZ/ZAOfractal) | Home of ZAO Fractal, the weekly Respect Game, Mondays at 6pm Eastern since 2024 | [zaofractal.vercel.app](https://zaofractal.vercel.app) |
+| [ZAOfractal](https://github.com/ZAODEVZ/ZAOfractal) | Home of ZAO Fractal, the weekly Respect Game, Mondays at 6pm Eastern since 2024 | [fractal.thezao.com](https://fractal.thezao.com) |
 | [ZAOcowork](https://github.com/ZAODEVZ/ZAOcowork) | The team's shared task board, with a Telegram bot writing to it | [thezao.xyz](https://thezao.xyz) |
 | [ZAOscout](https://github.com/ZAODEVZ/ZAOscout) | Read Reddit, X and Farcaster from the command line, with no API keys or login | [Site](https://za-oscout.vercel.app) |
 | [Zuke](https://github.com/ZAODEVZ/Zuke) | Live audio rooms for Farcaster communities, powered by Juke | [zuke.thezao.com](https://zuke.thezao.com) |
@@ -183,7 +183,7 @@ I am also open to part-time gigs. Anything virtual or digital. I am a jack of al
 |---|---|---|
 | 2023 to now | Founder | The ZAO |
 | 2024 to now | Co-founder on the ZAO side: ecosystem strategy, partnerships and public analytics | WaveWarZ |
-| 2024 to now | Building Automation Technician | A biomedical research institution in Maine |
+| 2022 to present | Building Automation Technician | A biomedical research institution in Maine |
 | 2022 to 2024 | Automation Engineer | PCC Structurals. Led a $1.5M robotics project that achieved a 7x throughput gain. |
 | 2022 | BS, Electrical Engineering | Rochester Institute of Technology |
 
@@ -274,7 +274,7 @@ The ZAO is that idea pointed at music. Artists hold their own margin, data and r
 
 **For AI agents:** my context box at [context.thezao.com/bettercallzaal](https://context.thezao.com/bettercallzaal) and The ZAO's at [context.thezao.com/thezao](https://context.thezao.com/thezao). Plain text, written to be read by a model. Every ZAO box is listed at [context.thezao.com](https://context.thezao.com).
 
-**The ZAO:** [thezao.com](https://thezao.com) | [X](https://x.com/TheZAODAO) | [Farcaster /zao](https://farcaster.xyz/~/channel/zao) | [Farcaster /zabal](https://farcaster.xyz/~/channel/zabal) | [Newsletter](https://paragraph.com/@thezao) | [Events calendar](https://luma.com/zao) | [The ZAO Co-Works](https://thezao.xyz) | [The papers](https://thezao.xyz/papers) | [ZAO 101](https://101.thezao.com) | [ZAO Fractal](https://zaofractal.vercel.app) | [Role tree on Hats](https://hats.thezao.com) | [ZAO OS](https://zaoos.com) | [ZABAL](https://zabal.art) | [GitHub, ZAO DEVZ](https://github.com/ZAODEVZ)
+**The ZAO:** [thezao.com](https://thezao.com) | [X](https://x.com/TheZAODAO) | [Farcaster /zao](https://farcaster.xyz/~/channel/zao) | [Farcaster /zabal](https://farcaster.xyz/~/channel/zabal) | [Newsletter](https://paragraph.com/@thezao) | [Events calendar](https://luma.com/zao) | [The ZAO Co-Works](https://thezao.xyz) | [The papers](https://thezao.xyz/papers) | [ZAO 101](https://101.thezao.com) | [ZAO Fractal](https://fractal.thezao.com) | [Role tree on Hats](https://hats.thezao.com) | [ZAO OS](https://zaoos.com) | [ZABAL](https://zabal.art) | [GitHub, ZAO DEVZ](https://github.com/ZAODEVZ)
 
 **ZAO Festivals and ZAOstock:** [zaostock.com](https://zaostock.com) | [X](https://x.com/ZAOFestivals) | [YouTube](https://www.youtube.com/@zaofestivals) | [Twitch replays](https://www.twitch.tv/zaofestivals/videos) | [Merch](https://merch.zaofestivals.com) | [Donate](https://zaostock.com/donate)
 
