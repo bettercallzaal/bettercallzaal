@@ -2,9 +2,9 @@
 
 Three things I build for other people, each with a finished example you can open. I do not hand-write code. I direct AI agents, review what they produce and make the calls, and [that process is public](README.md#how-i-work-with-ai-agents).
 
-I'm looking for clients. My rate is $100 an hour, and I'm willing to change the price based on need. You own what I build: your accounts, your repo, your domain.
+I'm looking for clients. You own what I build: your accounts, your repo, your domain.
 
-[Ask for the $5 consult](mailto:info@thezao.com?subject=Consult%20booking) | [Email](mailto:info@thezao.com) | [Back to profile](README.md)
+[Ask for the $5 consult](mailto:zaalp99@gmail.com?subject=Consult%20booking) | [Email](mailto:zaalp99@gmail.com) | [Back to profile](README.md)
 
 ## Start here: a 30-minute consult for $5
 
@@ -14,11 +14,13 @@ We talk through what you need. After the call I send you an agenda or a short re
 - **What you get:** the call, then the agenda or review in writing.
 - **Price:** $5. Email me and I send you the payment link. Once you pay, [pick a time on my calendar](https://cal.com/bettercallzaal/30min).
 
-[Ask for the $5 consult](mailto:info@thezao.com?subject=Consult%20booking)
+[Ask for the $5 consult](mailto:zaalp99@gmail.com?subject=Consult%20booking)
 
-## Working together: $100 an hour
+Or [email me what you need](mailto:zaalp99@gmail.com?subject=Proposal%20request), and I'll write back with a proposal for free.
 
-I tell you the hours up front, from the agenda. If the rate doesn't work for you, say so and we'll figure it out. Already working with me? [Email me](mailto:info@thezao.com) for the payment link.
+## Working together
+
+I tell you the price before we start. If it doesn't work for you, say so and we'll figure it out. Already working with me? [Email me](mailto:zaalp99@gmail.com) for the payment link.
 
 ## 1. Your site, in your name
 
@@ -80,7 +82,7 @@ For a crypto or music project that wants its numbers public and current.
 ## How it starts
 
 1. Send one line: the one problem eating your time.
-2. Ask for the $5 consult. I send the payment link, you pay, then you pick a time. After the call you get an agenda or review of what we would do together, with the hours.
+2. Pick one: a free proposal by email, or the $5 consult. For the consult, I send the payment link, you pay, then you pick a time. After the call you get an agenda or review of what we would do together, with the price.
 3. Work starts when you say yes.
 
 BetterCallZaal Strategies LLC. Based in Maine, working remotely.
