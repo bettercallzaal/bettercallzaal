@@ -12,13 +12,11 @@ BetterCallZaal is my personal brand and operating layer: build-in-public work, c
 
 **[bettercallzaal.com](https://bettercallzaal.com)** | [Portfolio](https://bettercallzaal.com/portfolio/) | [Resume](https://bettercallzaal.com/resume/) | [Farcaster](https://farcaster.xyz/zaal) | [X](https://x.com/bettercallzaal) | [BCZ YapZ](https://bczyapz.com) | [Book a call](https://cal.com/bettercallzaal)
 
-## Looking for my next role
-
-- I am looking for a salaried, remote role in developer relations or AI-agent operations. Part-time gigs are welcome too. See my [resume](https://bettercallzaal.com/resume/), [portfolio](https://bettercallzaal.com/portfolio/) and [AI-agent work](#how-i-work-with-ai-agents).
-
 ## Have a project?
 
-I also take on client work. See the [services and examples](SERVICES.md) for what I offer and how to ask about a consult.
+I take on client work. See the [services and examples](SERVICES.md) for what I offer and how to ask about a consult.
+
+Also open to forward deployed engineer roles.
 
 The context box for AI agents is linked under [How I work](#how-i-work-with-ai-agents) and [All my links](#all-my-links).
 
@@ -30,7 +28,6 @@ Everything below is folded. Open what you need.
 
 | If you are | Open |
 |---|---|
-| **Hiring** | [Resume](https://bettercallzaal.com/resume/), [portfolio](https://bettercallzaal.com/portfolio/) and [AI-agent work](#how-i-work-with-ai-agents) |
 | **Have a project** | [Services, experience and tools](#services-experience-and-tools) |
 | **An artist or musician** | [Ways to plug in](#ways-to-plug-in) |
 | **A developer or builder** | [Repos](#repos) and [how I work with AI agents](#how-i-work-with-ai-agents) |
@@ -173,7 +170,7 @@ I am a jack of all trades and can do several of these at once. To work with me, 
 | **AI agents and automation** | Set up Claude Code agents and the rules, checks and review steps that make them safe to rely on. | [How I work](#how-i-work-with-ai-agents) |
 | **Web and ops builds** | Sites, dashboards and operations tooling, shipped in the open. | [zaostock.com](https://zaostock.com), [WaveWarZ analytics](https://wwtracker.vercel.app) |
 
-**Have a project instead of a role?** Three kinds of work I take on, each with a finished example: [Services](SERVICES.md).
+**Have a project?** Three kinds of work I take on, each with a finished example: [Services](SERVICES.md).
 
 **Read more:** [Portfolio, four case studies](https://bettercallzaal.com/portfolio/) | [Resume](https://bettercallzaal.com/resume/) | [Every project](https://bettercallzaal.com/projects/)
 
@@ -186,8 +183,6 @@ I am a jack of all trades and can do several of these at once. To work with me, 
 | 2022 to present | Building Automation Technician | A biomedical research institution in Maine |
 | 2022 to 2024 | Automation Engineer | PCC Structurals. Led a $1.5M robotics project that achieved a 7x throughput gain. |
 | 2022 | BS, Electrical Engineering | Rochester Institute of Technology |
-
-After two large organizations, I am ready for a more agile one.
 
 **Tools:** Claude Code, Claude API and agents, Next.js, React, Node.js, Supabase, Farcaster SDK, Solana, Base, Discord.js, Vercel, Twitch and livestream production.
 
