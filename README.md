@@ -163,7 +163,7 @@ The WaveWarZ analytics are public at [wwtracker.vercel.app](https://wwtracker.ve
 
 <br>
 
-I am also open to part-time gigs. Anything virtual or digital. I am a jack of all trades and can do several of these at once:
+I am a jack of all trades and can do several of these at once. To work with me, start at [Services](SERVICES.md):
 
 | | What I can do for you | Proof |
 |---|---|---|
