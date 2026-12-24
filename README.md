@@ -16,6 +16,8 @@ BetterCallZaal is my personal brand and operating layer: build-in-public work, c
 
 I take on client work. See the [services and examples](SERVICES.md) for what I offer and how to ask about a consult.
 
+Also open to forward deployed engineer roles.
+
 The context box for AI agents is linked under [How I work](#how-i-work-with-ai-agents) and [All my links](#all-my-links).
 
 ---
